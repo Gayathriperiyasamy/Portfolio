@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gayathri P | Portfolio</title>
+
+<style>
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+margin:0;
+background:#f4f6ff;
+color:#111;
+transition:0.3s;
+}
+
+.dark{
+background:#0f172a;
+color:#eee;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 0;
+border-bottom:1px solid #ccc;
+}
+
+nav a{
+margin-left:15px;
+text-decoration:none;
+color:inherit;
+}
+
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.dark .card{
+background:#1e293b;
+}
+
+h1{
+margin:0;
+font-size:34px;
+}
+
+.btn{
+display:inline-block;
+padding:10px 15px;
+border-radius:8px;
+border:1px solid #ddd;
+margin-top:10px;
+margin-right:8px;
+text-decoration:none;
+font-weight:600;
+cursor:pointer;
+background:#f5f5f5;
+color:#0a35ff;
+}
+
+.btn:hover{
+background:#e8e8e8;
+}
+
+.chips{
+margin-top:10px;
+}
+
+.chip{
+display:inline-block;
+border:1px solid #ccc;
+padding:6px 12px;
+border-radius:20px;
+font-size:12px;
+margin:5px;
+}
+
+.section{
+margin-top:40px;
+}
+
+.project{
+background:white;
+padding:20px;
+border-radius:10px;
+margin-top:15px;
+box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+.dark .project{
+background:#1e293b;
+}
+
+.footer{
+margin-top:50px;
+text-align:center;
+color:#777;
+}
+
+.switch{
+position:relative;
+display:inline-block;
+width:60px;
+height:28px;
+margin-left:10px;
+}
+
+.switch input{
+display:none;
+}
+
+.slider{
+position:absolute;
+cursor:pointer;
+top:0;
+left:0;
+right:0;
+bottom:0;
+background:#ccc;
+border-radius:34px;
+transition:.4s;
+}
+
+.slider:before{
+position:absolute;
+content:"";
+height:22px;
+width:22px;
+left:4px;
+bottom:3px;
+background:white;
+border-radius:50%;
+transition:.4s;
+}
+
+input:checked + .slider{
+background:#2b63ff;
+}
+
+input:checked + .slider:before{
+transform:translateX(28px);
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:14px;
+margin:10px 0;
+border-radius:6px;
+border:none;
+background:#eee;
+font-size:16px;
+}
+
+.dark .contact-form input,
+.dark .contact-form textarea{
+background:#334155;
+color:white;
+}
+
+.contact-form button{
+margin-top:15px;
+padding:14px 30px;
+background:#0b3a82;
+border:none;
+color:white;
+font-size:18px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.edu-card{
+background:white;
+padding:20px;
+border-radius:14px;
+margin-top:15px;
+border:1px solid #ddd;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.dark .edu-card{
+background:#1e293b;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<nav>
+
+<h2>Gayathri P</h2>
+
+<div>
+
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#internships">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+
+<label class="switch">
+<input type="checkbox" onclick="toggleTheme()">
+<span class="slider"></span>
+</label>
+
+</div>
+
+</nav>
+
+
+<section class="hero">
+
+<div class="card">
+
+<h1>Computer Science Engineering Student</h1>
+
+<p>
+Motivated Computer Science Engineering student with knowledge in Java, HTML, CSS and MySQL.
+Interested in developing software applications and improving technical skills through
+projects and internships.
+</p>
+
+<a class="btn" href="#contact">Contact Me</a>
+
+<a class="btn" href="GAYATHRI_P_Resume.pdf" download>
+Download Resume
+</a>
+
+<button class="btn" onclick="copyEmail()">Copy Email</button>
+
+<a class="btn" href="#projects">View Projects</a>
+
+</div>
+
+
+<div class="card">
+
+<h3>Quick Info</h3>
+
+<p>
+📍 Thuraiyur, Tamil Nadu <br>
+📞 +91 8148170306 <br>
+📧 gayathriperiyasamy34@gmail.com
+</p>
+
+</div>
+
+</section>
+
+
+<section class="section" id="about">
+
+<h2>About</h2>
+
+<p>
+Computer Science Engineering student at Muthayammal Engineering College with
+interest in programming and web technologies. Passionate about learning new
+technologies and developing efficient solutions through practical projects.
+</p>
+
+</section>
+
+
+<section class="section" id="skills">
+
+<h2>Key Skills</h2>
+
+<div class="chips">
+
+<span class="chip">Java</span>
+<span class="chip">HTML</span>
+<span class="chip">CSS</span>
+<span class="chip">MySQL</span>
+<span class="chip">GitHub</span>
+<span class="chip">Visual Studio Code</span>
+<span class="chip">Eclipse</span>
+<span class="chip">Canva</span>
+<span class="chip">Problem Solving</span>
+
+</div>
+
+</section>
+
+
+<section class="section" id="experience">
+
+<h2>Internship</h2>
+
+<div class="project">
+
+<h3>Core Java Intern — Emglitz Technologies</h3>
+
+<p>
+Jun 27, 2024 – Jul 13, 2024 | Remote
+</p>
+
+<p>
+Completed internship training in Core Java and gained practical knowledge
+of Java programming concepts. Improved coding and problem-solving skills
+through practical exercises and project work.
+</p>
+
+</div>
+
+
+<div class="project">
+
+<h3>Full Stack Development Intern — Emglitz Technologies</h3>
+
+<p>
+Dec 23, 2024 – Jan 10, 2025 | Remote
+</p>
+
+<p>
+Designed and implemented a <b>"Simple To-Do List Application"</b> using
+frontend and backend technologies. Ensured data persistence and efficient
+retrieval through optimized database queries.
+</p>
+
+</div>
+
+</section>
+
+
+
+<section class="section" id="projects">
+
+<h2>Projects</h2>
+
+<div class="project">
+
+<h3>Simple To-Do List Application</h3>
+
+<p>
+Users can add, edit, delete and mark tasks as completed with titles,
+descriptions and deadlines. Provides a clean user interface and
+uses file handling or database storage for saving tasks.
+</p>
+
+<b>Skills:</b> Java, File Handling, UI Design
+
+</div>
+
+
+<div class="project">
+
+<h3>Smart Cab Reservation System</h3>
+
+<p>
+Developed a cab booking system where users can instantly reserve cabs
+by selecting pickup and drop locations. Provides real-time booking
+confirmation and secure storage of booking information.
+</p>
+
+<b>Skills:</b> Java, Database Management, System Design
+
+</div>
+
+</section>
+
+
+<section class="grid" id="education">
+
+<div class="card col-12">
+
+<h2>Education</h2>
+
+<div class="timeline">
+
+<div class="item">
+<div class="item-top">
+<div class="item-title">
+B.E — Computer Science and Engineering  
+Muthayammal Engineering College (Autonomous)
+</div>
+<div class="item-meta">2022 – 2026 • CGPA 7.9</div>
+</div>
+</div>
+
+<div class="item">
+<div class="item-top">
+<div class="item-title">
+HSC — Our Lady of Lourders Girls Higher Secondary School
+</div>
+<div class="item-meta">2022 • 81.3%</div>
+</div>
+</div>
+
+<div class="item">
+<div class="item-top">
+<div class="item-title">
+SSLC — Our Lady of Lourders Girls Higher Secondary School
+</div>
+<div class="item-meta">2020 • 71.6%</div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="contact">
+
+<h2 style="text-align:center;color:#0b3a82;font-size:40px;">Contact Me</h2>
+<p style="text-align:center;">Get In Touch</p>
+
+<div class="contact-form">
+
+<form onsubmit="sendMessage(event)">
+
+<input type="text" placeholder="Name" required>
+
+<input type="email" placeholder="Email" required>
+
+<input type="text" placeholder="Number" required>
+
+<textarea placeholder="Message" rows="5" required></textarea>
+
+<center>
+<button type="submit">Send Message</button>
+</center>
+
+</form>
+
+</div>
+
+</section>
+
+
+<div class="footer">
+
+Thanks for visiting and happy coding!
+
+</div>
+
+</div>
+
+
+<script>
+
+function copyEmail(){
+navigator.clipboard.writeText("gayathriperiyasamy34@gmail.com");
+alert("Email copied!");
+}
+
+function toggleTheme(){
+document.body.classList.toggle("dark");
+}
+
+function sendMessage(e){
+e.preventDefault();
+alert("Message Sent Successfully!");
+}
+
+</script>
+
+</body>
+</html>
